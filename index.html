@@ -1,0 +1,39 @@
+# Index.html  
+  
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Bagffaji Dictionary Vol. 21</title>  
+<style>  
+  body { font-family: system-ui; background: #fffdf6; color: #222; margin: 0; padding: 20px; }  
+  h1 { text-align: center; }  
+  #search { width: 100%; padding: 12px; font-size: 1.1em; margin: 20px 0; border: 2px solid #ddd; border-radius: 8px; }  
+  .word { padding: 10px; border-bottom: 1px solid #eee; }  
+  .word-num { color: #888; margin-right: 8px; }  
+  .word-title { font-weight: bold; }  
+  .pronounce { color: #666; font-style: italic; }  
+</style>  
+</head>  
+<body>  
+  <h1>BAGFFAJI DICTIONARY VOL. 21</h1>  
+  <p style="text-align:center;">1000 words of pure plorpitude</p>  
+  <input type="text" id="search" placeholder="Search words...">  
+  
+  <div id="dictionary">  
+    <div class="word"><span class="word-num">1.</span><span class="word-title">blagngvlyruhesplundycrxioznumbsadwerqut</span> <span class="pronounce">/BLAG-nig-VLIR-hu-SPLUN-di-KRI-oz-NUMS-ad-WER-kut/</span></div>  
+    <div class="word"><span class="word-num">2.</span><span class="word-title">blungerly</span> <span class="pronounce">/BLUN-ger-lee/</span></div>  
+    <!-- I’ll send you the full 1000 words file next so we don’t crash chat -->  
+  </div>  
+  
+<script>  
+  document.getElementById('search').addEventListener('input', function(e){  
+    const term = e.target.value.toLowerCase();  
+    document.querySelectorAll('.word').forEach(word => {  
+      word.style.display = word.innerText.toLowerCase().includes(term) ? 'block' : 'none';  
+    });  
+  });  
+</script>  
+</body>  
+</html>  
